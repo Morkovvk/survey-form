@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8">
+    <title>Survey form</title>
+</head>
+<body>
+<h1 id="title">Survey form</h1>
+<p id="description">
+    For better analysis and recommendations, fill out the form
+</p>
+<form id="survey-form">
+    <fieldset>
+    <label id="name-label" for="name">Name:
+        <input id="name"
+               type="text"
+               placeholder="Enter your name"
+               required
+        />
+    </label>
+    <label id="email-label" for="email">Email:
+        <input id="email"
+               type="email"
+               placeholder="Enter your email"
+               required
+        />
+    </label>
+    <label id="number-label" for="number">Age:
+        <input id="number"
+               type="number"
+               min="18"
+               max="55"
+               placeholder="Enter your age"
+        />
+    </label>
+    </fieldset>
+    <fieldset>
+    <p>Which option best describes your current role?</p>
+    <select id="dropdown">
+        <option disabled selected value>Select current role</option>
+        <option value="student">Student</option>
+        <option value="job">Full Time Job</option>
+        <option value="learner">Full Time Learner</option>
+        <option value="preferNo">Prefer not to say</option>
+        <option value="other">Other</option>
+    </select>
+    </fieldset>
+    <fieldset>
+    <p>Do you have work experience?</p>
+    <label>
+        <input
+                name="user"
+                type="radio"
+                value="yes"
+                class="inline"
+
+        >Yes
+    </label>
+    <label>
+        <input
+                name="user"
+                type="radio"
+                value="no"
+                class="inline"
+
+        >No
+    </label>
+    </fieldset>
+
+    <fieldset>
+    <p>Уour desired salary?</p>
+    <label>
+        <input
+                name="prefer"
+                value="200$"
+                type="checkbox"
+                class="inline"
+        >200$
+    </label>
+    <label>
+        <input
+                name="prefer"
+                value="500$"
+                type="checkbox"
+                class="inline"
+        >500$
+    </label>
+    <label>
+        <input
+                name="prefer"
+                value="800$"
+                type="checkbox"
+                class="inline"
+        >800$
+    </label>
+    <label>
+        <input
+                name="prefer"
+                value="1000$"
+                type="checkbox"
+                class="inline"
+        >1000$
+    </label>
+    <p>Here you can leave more information about yourself, wishes or previous experience</p>
+    <textarea
+            id="comments"
+            name="comments"
+            placeholder="Enter your comments here))"></textarea>
+
+    <button
+            type="submit"
+            id="submit"
+    >Submit
+    </button>
+    </fieldset>
+</form>
+</body>
+</html>
